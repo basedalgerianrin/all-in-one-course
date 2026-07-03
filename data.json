@@ -1,0 +1,1527 @@
+{
+  "generated": "2026-07-03",
+  "categories": [
+    {
+      "id": "fullstack",
+      "name": "Full-Stack Web Development",
+      "cert_target": "Portfolio Mastery (AWS Certified Developer – Associate / Meta Professional Cert optional)",
+      "cert_note": "No single dominant full-stack cert exists in 2026. AWS Certified Developer – Associate is real but scoped to AWS deployment skills (~$82,200 US median salary, ~27% avg uplift per 2026 ZipRecruiter data). Meta's Professional Certificate is the strongest brand-signal certificate option but less embedded in hiring workflows. Portfolio/project mastery remains the real bar — the terminal deliverable of this track should be a built, deployed, portfolio-quality project.",
+      "modules": [
+        {
+          "title": "freeCodeCamp",
+          "repo_url": "https://github.com/freeCodeCamp/freeCodeCamp",
+          "stars": 450922,
+          "description": "Interactive challenge engine + curriculum: HTML/CSS/JS through backend/DB/APIs, ending in real certifications.",
+          "why": "Not a link-list — thousands of real auto-graded coding challenges, actively maintained (pushed 2026-07-02).",
+          "stage": "foundation",
+          "cert_targets": [
+            "Portfolio"
+          ],
+          "labs": [
+            {
+              "name": "Challenge blocks",
+              "path_or_url": "https://github.com/freeCodeCamp/freeCodeCamp/tree/main/curriculum/challenges/english/blocks"
+            },
+            {
+              "name": "Certification projects",
+              "path_or_url": "https://github.com/freeCodeCamp/freeCodeCamp/tree/main/curriculum/challenges/english/certifications"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": "https://www.youtube.com/@freecodecamp",
+          "phase": 3
+        },
+        {
+          "title": "JavaScript30",
+          "repo_url": "https://github.com/wesbos/JavaScript30",
+          "stars": 29189,
+          "description": "30 Day Vanilla JS Challenge.",
+          "why": "30 real buildable mini-projects, zero frameworks, forces DOM/JS fluency.",
+          "stage": "foundation",
+          "cert_targets": [
+            "Portfolio"
+          ],
+          "labs": [
+            {
+              "name": "30 daily projects",
+              "path_or_url": "https://github.com/wesbos/JavaScript30"
+            }
+          ],
+          "video_local_path": "videos/fullstack/javascript30/",
+          "video_source_url": "https://www.youtube.com/playlist?list=PLu8EoSxDXHP6CGK4YVJhL_VWetA865GOH",
+          "video_local_files": [
+            "01 - Make a JavaScript Drum Kit in Vanilla JS! #JavaScript30 1⧸30.mp4",
+            "02 - We build a CSS + JS Clock in Vanilla JS — #JavaScript30 2⧸30.mp4",
+            "03 - Woah! CSS Variables？! — #JavaScript30 3⧸30.mp4",
+            "04 - JavaScript Array Cardio Practice - Day 1 — #JavaScript30 4⧸30.mp4",
+            "05 - Flexbox + JavaScript Image Gallery — #JavaScript30 5⧸30.mp4",
+            "06 - Ajax Type Ahead with fetch() - #JavaScript30 6⧸30.mp4",
+            "07 - .some(), .every(), .find() and [...SPREADS] — Array Cardio Day 2 - #JavaScript30 7⧸30.mp4",
+            "08 - Let's build something fun with HTML5 Canvas - #JavaScript30 8⧸30.mp4",
+            "09 - 14 Must Know Chrome Dev Tools Tricks - #JavaScript30 9⧸30.mp4",
+            "10 - JS Checkbox Challenge! #JavaScript30 10⧸30.mp4",
+            "11 - Custom HTML5 Video Player - #JavaScript30 11⧸30.mp4",
+            "12 - JavaScript KONAMI CODE! #JavaScript30 12⧸30.mp4",
+            "13 - Vanilla JavaScript Slide In on Scroll - #JavaScript30 13⧸30.mp4",
+            "14 - JavaScript Fundamentals： Reference VS Copy #JavaScript30 14⧸30.mp4",
+            "15 - How LocalStorage and Event Delegation work. #JavaScript30 15⧸30.mp4",
+            "16 - CSS Text Shadow on Mouse Move Effect - #JavaScript30 16⧸30.mp4",
+            "17 - JavaScript Practice： Sorting Band Names without articles - #JavaScript30 17⧸30.mp4",
+            "18 - How JavaScript's Array Reduce Works - #JavaScript30 18⧸30.mp4",
+            "19 - Unreal Webcam Fun with getUserMedia() and HTML5 Canvas - #JavaScript30 19⧸30.mp4",
+            "20 - JavaScript Speech Recognition #JavaScript30 20⧸30.mp4",
+            "21 - JavaScript Geolocation based Speedometer and Compass - #JavaScript30 21⧸30.mp4",
+            "22 - JavaScript  Exercise： Follow Along Links - #JavaScript30 22⧸30.mp4",
+            "23 - JavaScript Text-To-Speech - #JavaScript30 23⧸30.mp4",
+            "24 - Vanilla JavaScript Sticky Nav - #JavaScript30 24⧸30.mp4",
+            "25 - JavaScript Event Capture, Propagation and Bubbling - #JavaScript30 25⧸30.mp4",
+            "26 - Stripe Follow Along Dropdown Navigation - #JavaScript30 26⧸30.mp4",
+            "27 - JavaScript Interface Challenge： Click and Drag to Scroll - #JavaScript30 27⧸30.mp4",
+            "28 - Build a Experimental Video Speed Controller UI - #JavaScript30 28⧸30.mp4",
+            "29 - Vanilla JS Countdown Timer - #JavaScript30 29⧸30.mp4",
+            "30 - Make a Whack A Mole Game with Vanilla JS - #JavaScript30 30⧸30.mp4"
+          ],
+          "phase": 3
+        },
+        {
+          "title": "Full Stack Open (University of Helsinki)",
+          "repo_url": "https://github.com/fullstack-hy2020/fullstack-hy2020.github.io",
+          "stars": 2179,
+          "description": "React, Redux, Node/Express, MongoDB, GraphQL, TypeScript, testing, CI/CD, Docker.",
+          "why": "Rigorous, actively updated (2026); real graded exercises via your own GitHub repo; free University of Helsinki ECTS credit option.",
+          "stage": "intermediate",
+          "cert_targets": [
+            "Portfolio",
+            "University credit (optional)"
+          ],
+          "labs": [
+            {
+              "name": "Parts 0-11 (build the Bloglist app)",
+              "path_or_url": "https://fullstackopen.com"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 3
+        },
+        {
+          "title": "pgexercises (PostgreSQL Exercises)",
+          "repo_url": "https://github.com/AlisdairO/pgexercises",
+          "stars": 425,
+          "description": "PostgreSQL Exercises website source.",
+          "why": "Source of pgexercises.com — 80+ graded SQL exercises, SELECT/WHERE through joins/aggregations/window/recursive queries. No higher-star equivalent found with comparable depth.",
+          "stage": "intermediate",
+          "cert_targets": [
+            "Portfolio"
+          ],
+          "labs": [
+            {
+              "name": "80+ graded SQL exercises",
+              "path_or_url": "https://pgexercises.com"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 3
+        },
+        {
+          "title": "RealWorld",
+          "repo_url": "https://github.com/realworld-apps/realworld",
+          "stars": 83695,
+          "description": "Exemplary fullstack Medium.com clone spec, implemented across React, Angular, Node, Django, and dozens more.",
+          "why": "Shared real API spec implemented in dozens of independent codebases — study production-realistic patterns then build your own against the same contract.",
+          "stage": "advanced",
+          "cert_targets": [
+            "Portfolio"
+          ],
+          "labs": [
+            {
+              "name": "API spec",
+              "path_or_url": "https://github.com/realworld-apps/realworld/tree/main/specs"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 3
+        },
+        {
+          "title": "Complete Node.js Bootcamp",
+          "repo_url": "https://github.com/jonasschmedtmann/complete-node-bootcamp",
+          "stars": 3538,
+          "description": "Starter files, final projects for a production-style REST API.",
+          "why": "Real starter → build-along → final code: auth/JWT, MongoDB, security hardening, error handling, email, payments.",
+          "stage": "advanced",
+          "cert_targets": [
+            "Portfolio"
+          ],
+          "labs": [
+            {
+              "name": "Starter → final REST API build",
+              "path_or_url": "https://github.com/jonasschmedtmann/complete-node-bootcamp"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 3
+        },
+        {
+          "title": "Docker Curriculum",
+          "repo_url": "https://github.com/prakhar1989/docker-curriculum",
+          "stars": 6063,
+          "description": "Comprehensive tutorial on getting started with Docker.",
+          "why": "Genuinely hands-on — containerize and deploy a real Flask app with actual commands.",
+          "stage": "advanced",
+          "cert_targets": [
+            "AWS Certified Developer – Associate (deployment domain)"
+          ],
+          "labs": [
+            {
+              "name": "Containerize + deploy a Flask app",
+              "path_or_url": "https://github.com/prakhar1989/docker-curriculum"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 3
+        },
+        {
+          "title": "Awesome Compose",
+          "repo_url": "https://github.com/docker/awesome-compose",
+          "stars": 45730,
+          "description": "Real, runnable multi-container application stacks (framework + DB + reverse-proxy combos).",
+          "why": "Directly practices the deployment/containerization domain tested in AWS Certified Developer – Associate.",
+          "stage": "cert_prep",
+          "cert_targets": [
+            "AWS Certified Developer – Associate"
+          ],
+          "labs": [
+            {
+              "name": "Deploy + inspect multi-container stacks",
+              "path_or_url": "https://github.com/docker/awesome-compose"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 3
+        }
+      ],
+      "stage_intro": {
+        "foundation": "Get fluent in vanilla HTML/CSS/JS before reaching for a framework — freeCodeCamp gives you the graded curriculum, JavaScript30 forces you to actually build 30 real things with it.",
+        "intermediate": "Now layer on a real stack: React, Node, a database, and the SQL you'll need once a document store isn't enough.",
+        "advanced": "Build for real — a guided REST API build-along first, then your own app built against a shared, production-realistic spec.",
+        "cert_prep": "Containerize and deploy what you built — this is the domain AWS Certified Developer – Associate actually tests."
+      }
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "cert_target": "Hands-on Mastery (no individual developer certification exists)",
+      "cert_note": "Confirmed live: the Rust Foundation launched \"Rust Foundation Trusted Training\" in June 2026, but it accredits training providers, not individual developers — not a personal credential. No industry-standard Rust exam exists. Target remains hands-on mastery via real projects.",
+      "modules": [
+        {
+          "title": "rustlings",
+          "repo_url": "https://github.com/rust-lang/rustlings",
+          "stars": 63420,
+          "description": "Small exercises to get you used to reading and writing Rust code.",
+          "why": "Official rust-lang org repo, actively pushed, the de facto standard first-touch exercise set.",
+          "stage": "foundation",
+          "cert_targets": [],
+          "labs": [
+            {
+              "name": "20 topic dirs (exercises/00_intro → 19_smart_pointers)",
+              "path_or_url": "https://github.com/rust-lang/rustlings/tree/main/exercises"
+            }
+          ],
+          "video_local_path": "videos/rust/rustlings/",
+          "video_source_url": "https://www.youtube.com/playlist?list=PLauX9TuJ8sfyaLPZ1udS3zS_V9YXdsbtc",
+          "video_local_files": [
+            "01 - Rust For Beginners Tutorial - Variables.mp4",
+            "02 - Rust For Beginners Tutorial - Functions.mp4",
+            "03 - Rust For Beginners Tutorial - Conditions.mp4",
+            "04 - Rust For Beginners Tutorial - Rustlings Quiz.mp4",
+            "05 - Rust For Beginners Tutorial - Ownership Basics.mp4",
+            "06 - Rust For Beginners Tutorial - Primitive Types.mp4",
+            "07 - Rust For Beginners Tutorial - Structs.mp4",
+            "08 - Rust For Beginners Tutorial - Enums.mp4",
+            "09 - Rust For Beginners Tutorial - Modules.mp4",
+            "10 - Rust For Beginners Tutorial - Vectors.mp4",
+            "11 - Rust For Beginners Tutorial - HashMaps.mp4",
+            "12 - Rust For Beginners Tutorial - Strings.mp4",
+            "13 - Rust For Beginners Tutorial - More Strings.mp4",
+            "14 - Rust For Beginners Tutorial - Error handling.mp4",
+            "15 - Rust For Beginners Tutorial - Generics.mp4",
+            "16 - Rust For Beginners Tutorial - Options.mp4",
+            "17 - Rust For Beginners Tutorial - Traits.mp4",
+            "18 - Rust For Beginners Tutorial - Basic Testing.mp4",
+            "19 - Rust For Beginners Tutorial - Box Smart Pointers.mp4",
+            "20 - Rust For Beginners Tutorial - Reference Counters.mp4",
+            "21 - Rust For Beginners Tutorial - Iterators.f137.mp4",
+            "21 - Rust For Beginners Tutorial - Iterators.mp4",
+            "22 - Rust For Beginners Tutorial - Threads.mp4",
+            "23 - Rust For Beginners Tutorial - Macros.mp4",
+            "24 - Rust For Beginners Tutorial - Linting with Clippy.mp4",
+            "25 - Rust For Beginners Tutorial - Converting Types.mp4"
+          ],
+          "phase": 2
+        },
+        {
+          "title": "The Rust Programming Language (the book)",
+          "repo_url": "https://github.com/rust-lang/book",
+          "stars": 17981,
+          "description": "The official Rust book source.",
+          "why": "Canonical official-org text; pair with rustlings for hands-on reinforcement of each chapter.",
+          "stage": "foundation",
+          "cert_targets": [],
+          "labs": [
+            {
+              "name": "End-of-chapter projects (guessing game, CLI grep clone, multithreaded web server)",
+              "path_or_url": "https://github.com/rust-lang/book"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 2
+        },
+        {
+          "title": "Rust By Practice",
+          "repo_url": "https://github.com/sunface/rust-by-practice",
+          "stars": 14628,
+          "description": "Narrowing the gap between beginner and skilled-dev through challenging examples, exercises and projects.",
+          "why": "Purpose-built exercise companion to the popular sunface/rust-course book (30,582 stars).",
+          "stage": "intermediate",
+          "cert_targets": [],
+          "labs": [
+            {
+              "name": "practices/ + solutions/",
+              "path_or_url": "https://github.com/sunface/rust-by-practice"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 2
+        },
+        {
+          "title": "TheAlgorithms/Rust",
+          "repo_url": "https://github.com/TheAlgorithms/Rust",
+          "stars": 25895,
+          "description": "All Algorithms implemented in Rust.",
+          "why": "Forces implementing real data structures/algorithms idiomatically (ownership, generics, trait bounds).",
+          "stage": "intermediate",
+          "cert_targets": [],
+          "labs": [
+            {
+              "name": "src/ organized by algorithm category",
+              "path_or_url": "https://github.com/TheAlgorithms/Rust/tree/master/src"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 2
+        },
+        {
+          "title": "Tokio",
+          "repo_url": "https://github.com/tokio-rs/tokio",
+          "stars": 32430,
+          "description": "A runtime for writing reliable asynchronous applications with Rust.",
+          "why": "The industry-standard async runtime — virtually every production async Rust service depends on it.",
+          "stage": "advanced",
+          "cert_targets": [],
+          "labs": [
+            {
+              "name": "Official tutorial, builds a real client/server",
+              "path_or_url": "https://tokio.rs/tokio/tutorial"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 4
+        },
+        {
+          "title": "mini-redis",
+          "repo_url": "https://github.com/tokio-rs/mini-redis",
+          "stars": 4717,
+          "description": "Incomplete Redis client and server implementation using Tokio, for learning purposes.",
+          "why": "Official Tokio team's own build-your-own-X project — real async TCP server/client with connection handling, framing, graceful shutdown.",
+          "stage": "advanced",
+          "cert_targets": [],
+          "labs": [
+            {
+              "name": "server.rs, connection.rs, db.rs, frame.rs, parse.rs, shutdown.rs",
+              "path_or_url": "https://tokio.rs/tokio/tutorial/setup"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 4
+        },
+        {
+          "title": "ripgrep (read + extend)",
+          "repo_url": "https://github.com/BurntSushi/ripgrep",
+          "stars": 65711,
+          "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore.",
+          "why": "Real, widely-shipped production CLI tool (bundled in VS Code, many Linux distros) — read production-grade Rust, then build your own CLI of similar scope.",
+          "stage": "capstone",
+          "cert_targets": [],
+          "labs": [
+            {
+              "name": "Read source; build your own CLI tool (guide: rust-cli/book)",
+              "path_or_url": "https://github.com/BurntSushi/ripgrep"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 4
+        }
+      ],
+      "stage_intro": {
+        "foundation": "Rust punishes vague understanding, so start with the official book for the mental model and rustlings for the muscle memory — work them in parallel, not sequentially.",
+        "intermediate": "Drill the language against real exercises and real algorithms until ownership/borrowing stop being something you have to consciously think about.",
+        "advanced": "Tokio is the async runtime nearly all production Rust depends on; mini-redis applies it directly by having you build a real async server with it.",
+        "capstone": "Take one flagship project to completion: ripgrep is the reference for what production-grade Rust CLI tooling looks like — read it, then build something of similar scope yourself."
+      }
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "cert_target": "PCAP → PCPP1 (Python Institute)",
+      "cert_note": "PCAP-31-03 (40 items: Modules&Packages 12%, Exceptions 14%, Strings 18%, OOP 34%, Comprehensions/Lambdas/I-O 22%, pass ≥70%) and PCPP-32-101 (45 items: Advanced OOP 35%, PEP8 12%, GUI 20%, Network Programming 18%, File Processing 15%) confirmed current. IMPORTANT: current exam versions retire 2026-08-31 — new versions add expiration periods for the first time (currently non-expiring). Sit before the cutoff if possible. No GitHub repo found at meaningful scale for dedicated cert-prep labs; use Python Institute's free Edube courses (edube.org) as the exam-prep spine.",
+      "modules": [
+        {
+          "title": "30 Days of Python",
+          "repo_url": "https://github.com/Asabeneh/30-Days-Of-Python",
+          "stars": 67100,
+          "description": "Step-by-step guide to learn Python in 30 days.",
+          "why": "Every day folder has a lesson plus graded Exercise Level 1 & 2 sets and starter .py files.",
+          "stage": "foundation",
+          "cert_targets": [
+            "PCEP/early PCAP"
+          ],
+          "labs": [
+            {
+              "name": "01_Day_Introduction → 30_Day...",
+              "path_or_url": "https://github.com/Asabeneh/30-Days-Of-Python"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": "https://www.youtube.com/channel/UC7PNRuno1rzYPb1xLa4yktw",
+          "phase": 1
+        },
+        {
+          "title": "Real Python materials",
+          "repo_url": "https://github.com/realpython/materials",
+          "stars": 5181,
+          "description": "Bonus materials, exercises, and example projects for Real Python tutorials.",
+          "why": "Official Real Python companion repo, pushed same-day as research (2026-07-02); real runnable projects.",
+          "stage": "intermediate",
+          "cert_targets": [
+            "PCAP (strings 18%, OOP 34%)"
+          ],
+          "labs": [
+            {
+              "name": "Per-tutorial project folders",
+              "path_or_url": "https://github.com/realpython/materials"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 2
+        },
+        {
+          "title": "Exercism Python track",
+          "repo_url": "https://github.com/exercism/python",
+          "stars": 2437,
+          "description": "Exercism exercises in Python.",
+          "why": "Mentor-reviewed, test-driven-development platform; each exercise ships a stub + solution template + pytest tests.",
+          "stage": "intermediate",
+          "cert_targets": [
+            "PCAP (OOP, exceptions, strings)"
+          ],
+          "labs": [
+            {
+              "name": "exercises/concept + exercises/practice",
+              "path_or_url": "https://github.com/exercism/python"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 2
+        },
+        {
+          "title": "TheAlgorithms/Python",
+          "repo_url": "https://github.com/TheAlgorithms/Python",
+          "stars": 222381,
+          "description": "All Algorithms implemented in Python.",
+          "why": "#16 all-language star rank; 45+ categorized topic dirs, each file self-contained/testable.",
+          "stage": "advanced",
+          "cert_targets": [
+            "CS fundamentals for PCPP"
+          ],
+          "labs": [
+            {
+              "name": "data_structures/, dynamic_programming/, sorts/, graphs/, etc.",
+              "path_or_url": "https://github.com/TheAlgorithms/Python"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 2
+        },
+        {
+          "title": "Architecture Patterns with Python (Cosmic Python)",
+          "repo_url": "https://github.com/cosmicpython/book",
+          "stars": 3828,
+          "description": "A book about Pythonic application architecture patterns for managing complexity.",
+          "why": "Free full book text + code; each chapter maps to a git-branch-based hands-on exercise with dedicated tooling (reset-exercise-branches.py) — genuinely professional-tier content.",
+          "stage": "advanced",
+          "cert_targets": [
+            "Beyond PCPP1 — real professional practice"
+          ],
+          "labs": [
+            {
+              "name": "13 chapters, branch-based exercises",
+              "path_or_url": "https://cosmicpython.com"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 2
+        },
+        {
+          "title": "Project-Based Learning (Python section)",
+          "repo_url": "https://github.com/practical-tutorials/project-based-learning",
+          "stars": 271859,
+          "description": "Curated list of project-based tutorials.",
+          "why": "Full build-a-real-app tutorials (Flask apps, bots, ML projects), not toy snippets. Use for the portfolio-project stage, not as a standalone exercise set.",
+          "stage": "advanced",
+          "cert_targets": [
+            "Portfolio"
+          ],
+          "labs": [
+            {
+              "name": "Python section links",
+              "path_or_url": "https://github.com/practical-tutorials/project-based-learning"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 2
+        },
+        {
+          "title": "Async Techniques and Examples in Python",
+          "repo_url": "https://github.com/talkpython/async-techniques-python-course",
+          "stars": 480,
+          "description": "Async Techniques and Examples in Python Course.",
+          "why": "Backing org Talk Python Training is an established professional Python education brand; covers threading, multiprocessing, asyncio, Cython parallelism.",
+          "stage": "cert_prep",
+          "cert_targets": [
+            "PCPP1 Network Programming (18%)"
+          ],
+          "labs": [
+            {
+              "name": "Threading/multiprocessing/asyncio labs",
+              "path_or_url": "https://training.talkpython.fm/courses/details/async-in-python-with-threading-and-multiprocessing"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 2
+        }
+      ],
+      "stage_intro": {
+        "foundation": "30 Days of Python gets you through syntax fast with daily graded exercises — the goal here is momentum, not mastery.",
+        "intermediate": "Now build real fluency: Exercism's mentor-reviewed, test-driven exercises alongside Real Python's official project walkthroughs.",
+        "advanced": "Algorithms, professional application-architecture patterns, and real portfolio projects — this is where you stop writing scripts and start writing software.",
+        "cert_prep": "The one PCPP1-specific gap the rest of this track doesn't cover: concurrency (threading, multiprocessing, asyncio)."
+      }
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity & Pentesting",
+      "cert_target": "OSCP (via Security+ → PenTest+ → eJPT)",
+      "cert_note": "OSCP confirmed the industry gold standard for hands-on pentesting in 2026, ahead of PNPT/HTB CPTS/SANS GPEN. Course vehicle: OffSec PEN-200. Exam: 23h45m hands-on + 24h report, pass 70/100 (60 pts across 3 standalone machines + mandatory 40-pt AD set, no bonus points to offset a missed AD chain). No formal prerequisites, but the staged eJPT/PenTest+/Security+ ramp is explicitly recommended by 2026 sources for exam success. New OSCP+ designation expires after 3 years; original OSCP never expires.",
+      "modules": [
+        {
+          "title": "OWASP Juice Shop",
+          "repo_url": "https://github.com/juice-shop/juice-shop",
+          "stars": 13427,
+          "description": "Probably the most modern and sophisticated insecure web application.",
+          "why": "Gamified app, 100+ challenges across OWASP Top 10 categories, actively updated.",
+          "stage": "foundation",
+          "cert_targets": [
+            "Security+/PenTest+",
+            "eJPT"
+          ],
+          "labs": [
+            {
+              "name": "In-app challenges via scoreboard",
+              "path_or_url": "https://owasp-juice.shop"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 5
+        },
+        {
+          "title": "TCM Security — Practical Ethical Hacking Resources",
+          "repo_url": "https://github.com/TCM-Course-Resources/Practical-Ethical-Hacking-Resources",
+          "stars": 6083,
+          "description": "Companion repo to TCM's Practical Ethical Hacking course.",
+          "why": "Full-scope beginner→intermediate course (networking, Linux/Windows privesc, AD basics, web app hacking, buffer overflows); 15 hours free on YouTube.",
+          "stage": "foundation",
+          "cert_targets": [
+            "PenTest+",
+            "eJPT"
+          ],
+          "labs": [
+            {
+              "name": "Sibling repos: Linux-Privilege-Escalation-Resources, Windows-Privilege-Escalation-Resources",
+              "path_or_url": "https://github.com/TCM-Course-Resources"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": "https://www.youtube.com/@TCMSecurityAcademy",
+          "phase": 5
+        },
+        {
+          "title": "vulhub",
+          "repo_url": "https://github.com/vulhub/vulhub",
+          "stars": 20915,
+          "description": "Pre-built vulnerable environments based on docker-compose.",
+          "why": "Hundreds of docker-compose environments reproducing real, named CVEs (Log4Shell, Struts2, Shiro) — real-world exploit practice.",
+          "stage": "intermediate",
+          "cert_targets": [
+            "eJPT",
+            "OSCP"
+          ],
+          "labs": [
+            {
+              "name": "Per-CVE docker-compose.yml + walkthrough",
+              "path_or_url": "https://github.com/vulhub/vulhub"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 5
+        },
+        {
+          "title": "HackTricks",
+          "repo_url": "https://github.com/HackTricks-wiki/hacktricks",
+          "stars": 11731,
+          "description": "Living methodology encyclopedia of pentesting techniques.",
+          "why": "The reference the OSCP/HTB community uses mid-engagement for exact enumeration/exploitation commands. Updated daily. Pair with vulhub/GOAD boxes.",
+          "stage": "intermediate",
+          "cert_targets": [
+            "eJPT",
+            "OSCP"
+          ],
+          "labs": [
+            {
+              "name": "Reference companion — apply against live targets",
+              "path_or_url": "https://github.com/HackTricks-wiki/hacktricks"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 5
+        },
+        {
+          "title": "PayloadsAllTheThings",
+          "repo_url": "https://github.com/swisskyrepo/PayloadsAllTheThings",
+          "stars": 78879,
+          "description": "Payloads and bypasses for web app security and pentest/CTF.",
+          "why": "Massive, continuously updated payload/bypass library organized by vuln class; working reference during real CTFs/pentests.",
+          "stage": "intermediate",
+          "cert_targets": [
+            "PenTest+",
+            "eJPT",
+            "OSCP"
+          ],
+          "labs": [
+            {
+              "name": "Apply against DVWA/Juice Shop/vulhub targets",
+              "path_or_url": "https://github.com/swisskyrepo/PayloadsAllTheThings"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 5
+        },
+        {
+          "title": "GOAD (Game of Active Directory)",
+          "repo_url": "https://github.com/Orange-Cyberdefense/GOAD",
+          "stars": 7994,
+          "description": "A real, multi-VM vulnerable Active Directory forest you stand up yourself.",
+          "why": "Full lab = 5 VMs/2 forests/3 domains; GOAD-Light = 3 VMs/2 domains; MINILAB = 2 VMs/1 domain; plus SCCM lab and unguided challenge labs. Mirrors the AD portion of OSCP directly.",
+          "stage": "advanced",
+          "cert_targets": [
+            "OSCP (AD set)"
+          ],
+          "labs": [
+            {
+              "name": "Vagrant/Ansible/Proxmox lab deployment",
+              "path_or_url": "https://orange-cyberdefense.github.io/GOAD/"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 5
+        },
+        {
+          "title": "Local Privilege Escalation Workshop",
+          "repo_url": "https://github.com/sagishahar/lpeworkshop",
+          "stars": 2097,
+          "description": "Windows / Linux Local Privilege Escalation Workshop.",
+          "why": "Real conference workshop (PlatypusCon, BSidesPerth, CrikeyCon) with attack-tree curriculum, downloadable vulnerable lab VMs, exercise worksheets.",
+          "stage": "advanced",
+          "cert_targets": [
+            "OSCP (privesc, ~half the non-AD points)"
+          ],
+          "labs": [
+            {
+              "name": "Linux + Windows privesc lab VMs",
+              "path_or_url": "https://github.com/sagishahar/lpeworkshop"
+            }
+          ],
+          "video_local_path": "videos/cybersecurity/lpe-workshop/",
+          "video_source_url": "https://www.youtube.com/playlist?list=PLjG9EfEtwbvIrGFTx4XctK8IxkUJkAEqP",
+          "video_local_files": [
+            "01 - Windows Local Privilege Escalation - Kernel.mp4",
+            "02 - Windows Local Privilege Escalation - Services (binPath).mp4",
+            "03 - Windows Local Privilege Escalation - Services (DLL Hijacking).mp4",
+            "04 - Windows Local Privilege Escalation - Services (Unquoted Path).mp4",
+            "05 - Windows Local Privilege Escalation - Services (Registry).mp4",
+            "06 - Windows Local Privilege Escalation - Services (Executable File).mp4",
+            "07 - Windows Local Privilege Escalation - Registry (Autorun).mp4",
+            "08 - Windows Local Privilege Escalation - Registry (AlwaysInstallElevated).mp4",
+            "09 - Windows Local Privilege Escalation - Password Mining (Memory).mp4",
+            "10 - Windows Local Privilege Escalation - Password Mining (Registry).mp4",
+            "11 - Windows Local Privilege Escalation - Password Mining (Configuration Files).mp4",
+            "12 - Windows Local Privilege Escalation - Hot Potato.mp4",
+            "13 - Windows Local Privilege Escalation - Scheduled Tasks (Missing Binary).mp4",
+            "14 - Windows Local Privilege Escalation - Startup Applications.mp4"
+          ],
+          "phase": 5
+        },
+        {
+          "title": "Metasploit Framework",
+          "repo_url": "https://github.com/rapid7/metasploit-framework",
+          "stars": 38483,
+          "description": "The industry-standard exploitation framework.",
+          "why": "Used across virtually every professional engagement and every box above for exploit delivery, post-exploitation, pivoting.",
+          "stage": "advanced",
+          "cert_targets": [
+            "PenTest+",
+            "eJPT",
+            "OSCP"
+          ],
+          "labs": [
+            {
+              "name": "Metasploit Unleashed (free official course)",
+              "path_or_url": "https://www.offsec.com/metasploit-unleashed/"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 5
+        },
+        {
+          "title": "PEASS-ng (linPEAS/winPEAS)",
+          "repo_url": "https://github.com/peass-ng/PEASS-ng",
+          "stars": 20083,
+          "description": "Privilege Escalation Awesome Scripts Suite.",
+          "why": "Standard automated privesc-enumeration toolset run against essentially every OSCP/HTB box during the privesc phase.",
+          "stage": "advanced",
+          "cert_targets": [
+            "OSCP"
+          ],
+          "labs": [
+            {
+              "name": "Run against GOAD/lpeworkshop/vulhub targets",
+              "path_or_url": "https://github.com/peass-ng/PEASS-ng"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 5
+        },
+        {
+          "title": "SecLists",
+          "repo_url": "https://github.com/danielmiessler/SecLists",
+          "stars": 71887,
+          "description": "The security tester's companion — wordlists for usernames, passwords, URLs, fuzzing payloads.",
+          "why": "Essential wordlist toolkit used throughout every OSCP lab machine and the exam itself.",
+          "stage": "cert_prep",
+          "cert_targets": [
+            "OSCP"
+          ],
+          "labs": [
+            {
+              "name": "Used directly in exam methodology",
+              "path_or_url": "https://github.com/danielmiessler/SecLists"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 5
+        },
+        {
+          "title": "OSCP Cheat Sheet",
+          "repo_url": "https://github.com/0xsyr0/OSCP",
+          "stars": 3771,
+          "description": "OSCP Cheat Sheet.",
+          "why": "Actively maintained, community-vetted, organized to match the actual OSCP exam workflow (enumeration → foothold → privesc → AD).",
+          "stage": "cert_prep",
+          "cert_targets": [
+            "OSCP"
+          ],
+          "labs": [
+            {
+              "name": "Alternative: OlivierLaflamme/Cheatsheet-God (5,567 stars)",
+              "path_or_url": "https://github.com/0xsyr0/OSCP"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 5
+        }
+      ],
+      "stage_intro": {
+        "foundation": "Two deliberately different entry points: Juice Shop's gamified web challenges, and TCM's full-scope free course covering networking, privesc, AD, and web hacking in one 15-hour series.",
+        "intermediate": "These three are complementary tools, not alternative courses — run vulhub's real-CVE targets while keeping HackTricks and PayloadsAllTheThings open as live references, the way you actually would during an engagement.",
+        "advanced": "The core OSCP toolkit: a real Active Directory forest to attack (GOAD), a dedicated privilege-escalation curriculum, the industry-standard exploitation framework, and the enumeration scripts that run against almost every box.",
+        "cert_prep": "Your exam-day references — wordlists and a cheat sheet organized to match the actual OSCP workflow."
+      }
+    },
+    {
+      "id": "linux",
+      "name": "Linux Command Line / SysAdmin",
+      "cert_target": "RHCSA → RHCE (Red Hat)",
+      "cert_note": "RHCSA/RHCE confirmed the most respected Linux certs going into 2026, especially for enterprise/government hiring. RHCE requires a valid RHCSA first. RHCSA (EX200) is 100% performance-based (no multiple choice) — live RHEL VM, fix broken/unconfigured systems to spec. New for RHEL10 track: Podman container objectives added. RHCE (EX294) is built entirely around Ansible Automation. LPIC-1/Linux+ are NOT required stepping stones — skip unless a specific US-federal job requirement applies; the foundation-tier repos below cover the same ground.",
+      "modules": [
+        {
+          "title": "Introduction to Bash Scripting",
+          "repo_url": "https://github.com/bobbyiliev/introduction-to-bash-scripting",
+          "stars": 6117,
+          "description": "Free open-source bash scripting eBook with worked examples.",
+          "why": "Actively updated, widely cited in DevOps learning circles, practical examples not just theory.",
+          "stage": "foundation",
+          "cert_targets": [
+            "Pre-RHCSA shell fluency"
+          ],
+          "labs": [
+            {
+              "name": "Worked examples woven through chapters",
+              "path_or_url": "https://github.com/bobbyiliev/introduction-to-bash-scripting"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 1
+        },
+        {
+          "title": "Linux Upskill Challenge",
+          "repo_url": "https://github.com/snori74/linuxupskillchallenge",
+          "stars": 3427,
+          "description": "21-day structured sysadmin challenge (archived, but content stable).",
+          "why": "Each day a real hands-on task on your own remote Linux server: users, permissions, cron, logs, services, SSH hardening.",
+          "stage": "foundation",
+          "cert_targets": [
+            "RHCSA daily-ops objectives"
+          ],
+          "labs": [
+            {
+              "name": "21 daily hands-on tasks (01.md-21.md)",
+              "path_or_url": "https://github.com/snori74/linuxupskillchallenge"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 1
+        },
+        {
+          "title": "CLI Computing (learnbyexample)",
+          "repo_url": "https://github.com/learnbyexample/cli-computing",
+          "stars": 689,
+          "description": "Command line and text processing exercises.",
+          "why": "Real exercises/ and example_files/ dirs; author is a known CLI/regex/text-processing technical writer.",
+          "stage": "intermediate",
+          "cert_targets": [
+            "RHCSA shell scripting fluency"
+          ],
+          "labs": [
+            {
+              "name": "Exercises runnable against sample files",
+              "path_or_url": "https://github.com/learnbyexample/cli-computing"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 4
+        },
+        {
+          "title": "DevOps Exercises (Linux sections)",
+          "repo_url": "https://github.com/bregman-arie/devops-exercises",
+          "stars": 83001,
+          "description": "Interview-style Q&A plus hands-on exercises across Linux/networking/containers.",
+          "why": "Real exercises/shell/ and topics/linux/exercises directories with tasks and solutions.",
+          "stage": "intermediate",
+          "cert_targets": [
+            "RHCSA"
+          ],
+          "labs": [
+            {
+              "name": "exercises/shell/, topics/linux/exercises",
+              "path_or_url": "https://github.com/bregman-arie/devops-exercises"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 4
+        },
+        {
+          "title": "Lynis",
+          "repo_url": "https://github.com/CISOfy/lynis",
+          "stars": 15868,
+          "description": "Security auditing tool for Unix/Linux systems.",
+          "why": "Run lynis audit system against your own box, get a hardening/compliance report, then remediate — the tool IS the lab.",
+          "stage": "advanced",
+          "cert_targets": [
+            "RHCSA/RHCE production-readiness"
+          ],
+          "labs": [
+            {
+              "name": "lynis audit system → remediate findings",
+              "path_or_url": "https://github.com/CISOfy/lynis"
+            }
+          ],
+          "video_local_path": "videos/linux/lynis/",
+          "video_source_url": "https://www.youtube.com/watch?v=FYnrfkkVKD8",
+          "video_local_files": [
+            "NA - Awesome Linux Tools： Lynis from CISOfy.mp4"
+          ],
+          "phase": 4
+        },
+        {
+          "title": "Hardening (konstruktoid)",
+          "repo_url": "https://github.com/konstruktoid/hardening",
+          "stars": 1714,
+          "description": "Ansible role that hardens Ubuntu (systemd edition).",
+          "why": "Apply to a test VM, diff before/after, understand each hardening control.",
+          "stage": "advanced",
+          "cert_targets": [
+            "RHCE Ansible focus"
+          ],
+          "labs": [
+            {
+              "name": "Apply role, diff, review controls",
+              "path_or_url": "https://github.com/konstruktoid/hardening"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 4
+        },
+        {
+          "title": "RHCSA9 (Sander van Vugt)",
+          "repo_url": "https://github.com/sandervanvugt/rhcsa9",
+          "stars": 43,
+          "description": "RHCSA RHEL9 practice labs.",
+          "why": "Real auto-grading scripts (live-lab1-grade.sh ... live-lab15-grade.sh, live-mini-exam-grade.sh) — genuine practice-exam labs with pass/fail checking. Author is a widely-recognized RHCSA/RHCE trainer.",
+          "stage": "cert_prep",
+          "cert_targets": [
+            "RHCSA (EX200)"
+          ],
+          "labs": [
+            {
+              "name": "15 auto-graded labs + mini-exam",
+              "path_or_url": "https://github.com/sandervanvugt/rhcsa9"
+            }
+          ],
+          "video_local_path": "videos/linux/rhcsa9/",
+          "video_source_url": "https://www.youtube.com/playlist?list=PLC5eRS3MXpp-UH8wAJiouMThyhLgGHD3Y",
+          "video_local_files": [
+            "1 - Linux Commands Cheat Sheet - Learn where to find Linux Network Commands ｜ RHCSA 9.mp4",
+            "2 - How to use man pages - Your Linux commands cheat sheet ｜ RHCSA 9 tutorial.mp4",
+            "3 - Using a Linux editor. Introduction to vim and nano ｜ RHCSA 9 tutorial.mp4",
+            "4 - Vim tutorial - Get to understand the Linux vim editor ｜ RHCSA RHEL 9.mp4",
+            "5 - Learn about vim editor commands - vim cheat sheet ｜ RHCSA 9.mp4",
+            "6 - Lab for using essential Linux tools ｜ RHCSA 9 free video lesson.mp4"
+          ],
+          "phase": 4
+        },
+        {
+          "title": "RHCE9 (Sander van Vugt)",
+          "repo_url": "https://github.com/sandervanvugt/rhce9",
+          "stars": 29,
+          "description": "RHCE RHEL9 Ansible practice labs.",
+          "why": "Genuine Ansible playbooks/exercises (lab.yml, lab5.yaml, lesson11-lab/, roles/) — real automation lab files.",
+          "stage": "cert_prep",
+          "cert_targets": [
+            "RHCE (EX294 — Ansible Automation)"
+          ],
+          "labs": [
+            {
+              "name": "Ansible playbook exercises",
+              "path_or_url": "https://github.com/sandervanvugt/rhce9"
+            }
+          ],
+          "video_local_path": "videos/linux/rhce9/",
+          "video_source_url": "https://www.youtube.com/playlist?list=PLC5eRS3MXpp9-is2uG7HoEFjQswc5d0mM",
+          "video_local_files": [
+            "1 - Write Ansible Playbooks with YAML - Ansible Playbook Example.mp4",
+            "2 - Verify Playbook Syntax - Ansible Playbook Syntax Explained.mp4",
+            "3 - How to write Multiple Play Playbooks - Ansible Playbook Example.mp4",
+            "4 - Getting Started with Playbooks - Playbook exercise #AnsibleAutomation #EX294.mp4"
+          ],
+          "phase": 4
+        }
+      ],
+      "stage_intro": {
+        "foundation": "Two distinct skills: the 21-day Upskill Challenge builds daily sysadmin habits on a real remote server, while the bash scripting book builds the automation skill the exam and real work both need.",
+        "intermediate": "Text-processing and command-line fluency, reinforced through real exercises and interview-style problems.",
+        "advanced": "Harden a real box: run Lynis for an audit report, then use the konstruktoid Ansible role — the same tool RHCE tests — to actually fix what it finds.",
+        "cert_prep": "Auto-graded practice labs for both exams, from a widely-recognized RHCSA/RHCE trainer."
+      }
+    },
+    {
+      "id": "networking",
+      "name": "Networking",
+      "cert_target": "CCNA → CCNP Enterprise (Cisco)",
+      "cert_note": "CCNA (200-301 v1.1) confirmed current: 120-min exam, $300 USD, 6 domains (Network Fundamentals 20%, Network Access 20%, IP Connectivity 25%, IP Services 10%, Security Fundamentals 15%, Automation/Programmability 10%). CCNP Enterprise = ENCOR (350-401) + one concentration exam (e.g. ENARSI 300-410). ENCOR transitioned to v1.2 on 2026-03-19 — wireless content removed, Automation & AI now 15% of domains. No formally enforced prerequisite, but Cisco recommends CCNA (or 1-3yr experience) before CCNP Enterprise.",
+      "modules": [
+        {
+          "title": "Computer Networking: A Top-Down Approach (Wireshark labs)",
+          "repo_url": "https://github.com/wlabatey/computer_networking_a_top_down_approach",
+          "stars": 75,
+          "description": "Assignments and Wireshark labs for Kurose & Ross's textbook.",
+          "why": "Real hands-on packet capture/analysis exercises, not readme theory.",
+          "stage": "foundation",
+          "cert_targets": [],
+          "labs": [
+            {
+              "name": "assignments/, other_labs/, wireshark_labs/",
+              "path_or_url": "https://github.com/wlabatey/computer_networking_a_top_down_approach"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 1
+        },
+        {
+          "title": "Network Simulation Using Cisco Packet Tracer",
+          "repo_url": "https://github.com/harismuneer/Network-Simulation-Using-Cisco-Packet-Tracer",
+          "stars": 122,
+          "description": "VLSM subnetting + RIPv2 design exercise for a 3-company network.",
+          "why": "Real downloadable, runnable Packet Tracer topology (main/main file.pkt).",
+          "stage": "foundation",
+          "cert_targets": [
+            "CCNA (subnetting, RIPv2)"
+          ],
+          "labs": [
+            {
+              "name": "main file.pkt",
+              "path_or_url": "https://github.com/harismuneer/Network-Simulation-Using-Cisco-Packet-Tracer"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 1
+        },
+        {
+          "title": "MY-CCNA-Prep-1",
+          "repo_url": "https://github.com/imsiddhant/MY-CCNA-Prep-1",
+          "stars": 175,
+          "description": "15 real Packet Tracer labs built while preparing for CCNA.",
+          "why": "VLAN, Static/RIP/OSPF routing, IPv6 & floating routes, HSRP, TACACS+ AAA, WPA2-PSK WLAN, extended ACLs, GRE VPN, NTP, EtherChannel, PVST, port security, WLC.",
+          "stage": "intermediate",
+          "cert_targets": [
+            "CCNA"
+          ],
+          "labs": [
+            {
+              "name": "15 .pkt labs",
+              "path_or_url": "https://github.com/imsiddhant/MY-CCNA-Prep-1"
+            }
+          ],
+          "video_local_path": "videos/networking/my-ccna-prep-1/",
+          "video_source_url": "https://youtu.be/TsSCHq3rN0M",
+          "video_local_files": [
+            "NA - How I Passed the CCNA 200-301 ｜ The Best way to Pass CCNA Exam ｜ Resources and Methodology ｜ Ep. 1.mp4"
+          ],
+          "phase": 4
+        },
+        {
+          "title": "CCNA-Labs (O2sa)",
+          "repo_url": "https://github.com/O2sa/CCNA-Labs",
+          "stars": 41,
+          "description": "19 real Packet Tracer labs with topology diagrams and CLI command lists.",
+          "why": "Switch/router base config, DHCP, ACLs, NAT, CDP, Frame Relay WAN, IPv6 RIP, inter-VLAN routing, EIGRP/OSPF/RIP, MAC-flood security, password recovery.",
+          "stage": "intermediate",
+          "cert_targets": [
+            "CCNA"
+          ],
+          "labs": [
+            {
+              "name": "labs/ + labs-summaries/",
+              "path_or_url": "https://github.com/O2sa/CCNA-Labs"
+            }
+          ],
+          "video_local_path": "videos/networking/ccna-labs/",
+          "video_source_url": "https://www.youtube.com/playlist?list=PLE451B5C4C5D5AA94",
+          "video_local_files": [
+            "01 - شرح  OSI Layers.mp4",
+            "02 - البروتوكول TCP  و  UDP.mp4",
+            "03 - تقسيم الشبكات - الجزء الاول.mp4",
+            "04 - عناوين الشبكات - الجزء الثاني.mp4",
+            "05 - عناوين الشبكات - الجزء الاول.mp4",
+            "06 - تقسيم الشبكات - الجزء الثاني.mp4",
+            "07 - VLSM.mp4",
+            "08 - Router-Part1.mp4",
+            "09 - Router-Part2.mp4",
+            "10 - Router-Part3.mp4",
+            "11 - Router-Part4.mp4",
+            "12 - Router-Ports1.mp4",
+            "13 - Router-Ports2.mp4",
+            "14 - Routing-Protocol-1.mp4",
+            "15 - Routing-Protocol-2.mp4",
+            "16 - Routing-Protocol-3.mp4",
+            "17 - Routing-Protocol-4.mp4",
+            "18 - Routing-Protocol-5.mp4",
+            "19 - Routing-Protocol-6-2.mp4",
+            "20 - Access-Control-List-ALC(1).mp4",
+            "21 - Access-Control-List-ALC(3).mp4",
+            "22 - NAT-1.mp4",
+            "23 - NAT-2.mp4",
+            "24 - IPv6-1.mp4",
+            "25 - IPv6-2.mp4",
+            "26 - IPv6-3.mp4",
+            "27 - Switch-1.mp4",
+            "28 - Switch-2.mp4",
+            "29 - VLAN-1.mp4",
+            "30 - VLAN-2.mp4",
+            "31 - VLAN-3.mp4",
+            "32 - VTP.mp4",
+            "33 - Spanning-Tree-Protocol-(SPT)-1.mp4",
+            "34 - Spanning-Tree-Protocol-(SPT)-2.mp4",
+            "35 - Routing-Protocol-6-(1).mp4",
+            "36 - Access-Control-List-ALC(2).mp4",
+            "37 - Managing-Cisco-Internetwork-1.mp4",
+            "38 - Managing-Cisco-Internetwork-2.mp4",
+            "39 - Managing-Cisco-Internetwork-3.mp4",
+            "40 - DHCP.mp4",
+            "41 - WAN-1.mp4",
+            "42 - WAN-2.mp4",
+            "43 - WAN-3.mp4",
+            "44 - Inter-VLAN-Routing.mp4",
+            "45 - WLAN-1.mp4",
+            "46 - WLAN-2.mp4",
+            "47 - Router Ports1 - VUp.mp4"
+          ],
+          "phase": 4
+        },
+        {
+          "title": "containerlab",
+          "repo_url": "https://github.com/srl-labs/containerlab",
+          "stars": 2665,
+          "description": "Container-based network lab orchestrator (declarative topology-as-code).",
+          "why": "Actively maintained; official examples cover BGP, OSPF, EVPN, segment routing — represents the NetDevOps direction CCNP Enterprise now weights.",
+          "stage": "advanced",
+          "cert_targets": [
+            "CCNP Enterprise (Automation & AI domain)"
+          ],
+          "labs": [
+            {
+              "name": "containerlab.dev lab examples",
+              "path_or_url": "https://containerlab.dev/lab-examples/"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 4
+        },
+        {
+          "title": "CCNP-350-401 (frosteen)",
+          "repo_url": "https://github.com/frosteen/CCNP-350-401",
+          "stars": 29,
+          "description": "GNS3 labs (BGP, OSPF/EIGRP redistribution) plus ENCOR/ENARSI cert-guide PDFs.",
+          "why": "Direct lab practice for the CCNP Enterprise core exam.",
+          "stage": "cert_prep",
+          "cert_targets": [
+            "CCNP Enterprise (ENCOR 350-401)"
+          ],
+          "labs": [
+            {
+              "name": "BGP, OSPF/EIGRP redistribution GNS3 labs",
+              "path_or_url": "https://github.com/frosteen/CCNP-350-401"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 4
+        },
+        {
+          "title": "CCNP-Routing (bangmaple)",
+          "repo_url": "https://github.com/bangmaple/CCNP-Routing",
+          "stars": 26,
+          "description": "EVE-NG advanced-routing labs.",
+          "why": "Static routing, EIGRP features, OSPF (overview/LSA types/area types/features), redistribution & route filtering, PBR, BGP, troubleshooting.",
+          "stage": "cert_prep",
+          "cert_targets": [
+            "CCNP Enterprise (ENARSI 300-410)"
+          ],
+          "labs": [
+            {
+              "name": "EVE-NG advanced routing scenarios",
+              "path_or_url": "https://github.com/bangmaple/CCNP-Routing"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 4
+        }
+      ],
+      "stage_intro": {
+        "foundation": "Learn to read what's actually on the wire (Wireshark labs) and design a network from scratch (VLSM subnetting + RIPv2 in Packet Tracer) before touching CCNA-specific content.",
+        "intermediate": "Two lab sets covering different corners of the CCNA blueprint — work through both, they don't fully overlap.",
+        "advanced": "containerlab represents where CCNP Enterprise is actually headed: BGP/OSPF/EVPN as code, not just CLI config.",
+        "cert_prep": "The two CCNP Enterprise concentration exams need separate practice: ENCOR's core routing/redistribution, and ENARSI's advanced-routing scenarios."
+      }
+    },
+    {
+      "id": "ai-ml",
+      "name": "AI / Machine Learning",
+      "cert_target": "Google Professional ML Engineer + AWS ML Engineer Associate (MLA-C01)",
+      "cert_note": "CORRECTION vs. original plan: AWS Certified Machine Learning – Specialty retired 2026-03-31 — replaced by AWS Certified Machine Learning Engineer – Associate (MLA-C01), narrower in scope (SageMaker/AWS-service implementation, not deep ML theory). Google Professional ML Engineer remains current, refreshed for 2026 around the Gemini Enterprise Agent Platform and GenAI concerns. DeepLearning.AI's Machine Learning Specialization and Deep Learning Specialization (Andrew Ng) both remain live, unchanged in structure, and are the recommended depth track alongside either credential.",
+      "modules": [
+        {
+          "title": "ML For Beginners (Microsoft)",
+          "repo_url": "https://github.com/microsoft/ML-For-Beginners",
+          "stars": 87633,
+          "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all.",
+          "why": "Real lesson structure with graded quizzes; very active (pushed same-day as research).",
+          "stage": "foundation",
+          "cert_targets": [
+            "Prerequisite for both certs"
+          ],
+          "labs": [
+            {
+              "name": "1-Introduction → 9-Real-World, plus PyTorch_Fundamentals.ipynb",
+              "path_or_url": "https://github.com/microsoft/ML-For-Beginners"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 6
+        },
+        {
+          "title": "Homemade Machine Learning",
+          "repo_url": "https://github.com/trekhleb/homemade-machine-learning",
+          "stars": 24633,
+          "description": "Python examples of popular ML algorithms with interactive Jupyter demos and math explained.",
+          "why": "Implements algorithms from scratch in NumPy with the underlying math spelled out.",
+          "stage": "foundation",
+          "cert_targets": [
+            "Math/algorithm fundamentals"
+          ],
+          "labs": [
+            {
+              "name": "notebooks/ (interactive demos), homemade/ (from-scratch code)",
+              "path_or_url": "https://github.com/trekhleb/homemade-machine-learning"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 6
+        },
+        {
+          "title": "Hands-On Machine Learning (handson-ml3)",
+          "repo_url": "https://github.com/ageron/handson-ml3",
+          "stars": 13582,
+          "description": "Notebooks walking through ML/DL fundamentals with Scikit-Learn, Keras, TensorFlow 2.",
+          "why": "Companion code to Aurélien Géron's O'Reilly book, the most cited hands-on ML text.",
+          "stage": "intermediate",
+          "cert_targets": [
+            "General ML engineering base for both certs"
+          ],
+          "labs": [
+            {
+              "name": "19 numbered notebooks, landscape through production deployment",
+              "path_or_url": "https://github.com/ageron/handson-ml3"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 6
+        },
+        {
+          "title": "PyTorch for Deep Learning (Zero to Mastery)",
+          "repo_url": "https://github.com/mrdbourke/pytorch-deep-learning",
+          "stars": 18279,
+          "description": "Materials for the Learn PyTorch for Deep Learning course.",
+          "why": "10 sequential notebooks covering tensors through model deployment, plus a going_modular/ dir for production code structure. PyTorch is explicitly named in both cert exam guides.",
+          "stage": "advanced",
+          "cert_targets": [
+            "Google PMLE §2.2",
+            "AWS MLA-C01 Task 2.2"
+          ],
+          "labs": [
+            {
+              "name": "00_pytorch_fundamentals → 09_pytorch_model_deployment",
+              "path_or_url": "https://learnpytorch.io"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 6
+        },
+        {
+          "title": "Neural Networks: Zero to Hero (Karpathy)",
+          "repo_url": "https://github.com/karpathy/nn-zero-to-hero",
+          "stars": 23369,
+          "description": "Building backprop, a language model, and GPT from raw Python/PyTorch.",
+          "why": "Closest thing to understanding what's actually happening under the hood in neural nets.",
+          "stage": "advanced",
+          "cert_targets": [
+            "Model-architecture understanding"
+          ],
+          "labs": [
+            {
+              "name": "Build backprop → language model → GPT from scratch",
+              "path_or_url": "https://github.com/karpathy/nn-zero-to-hero"
+            }
+          ],
+          "video_local_path": "videos/ai-ml/nn-zero-to-hero/",
+          "video_source_url": "https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ",
+          "video_local_files": [
+            "01 - The spelled-out intro to neural networks and backpropagation： building micrograd.mp4",
+            "02 - The spelled-out intro to language modeling： building makemore.mp4",
+            "03 - Building makemore Part 2： MLP.mp4",
+            "04 - Building makemore Part 3： Activations & Gradients, BatchNorm.mp4",
+            "05 - Building makemore Part 4： Becoming a Backprop Ninja.mp4",
+            "06 - Building makemore Part 5： Building a WaveNet.mp4",
+            "07 - Let's build GPT： from scratch, in code, spelled out..mp4",
+            "08 - State of GPT ｜ BRK216HFS.mp4",
+            "09 - Let's build the GPT Tokenizer.mp4",
+            "10 - Let's reproduce GPT-2 (124M).mp4"
+          ],
+          "phase": 6
+        },
+        {
+          "title": "Hugging Face Course",
+          "repo_url": "https://github.com/huggingface/course",
+          "stars": 4032,
+          "description": "The Hugging Face course on Transformers.",
+          "why": "Written by the team that maintains the industry-standard transformers library.",
+          "stage": "advanced",
+          "cert_targets": [
+            "Google PMLE §1.2/3.2",
+            "AWS MLA-C01 Task 2.2 (fine-tuning)"
+          ],
+          "labs": [
+            {
+              "name": "chapters/ Colab-linked notebooks",
+              "path_or_url": "https://github.com/huggingface/course"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 6
+        },
+        {
+          "title": "AWS ML Engineer Associate Exam Notes",
+          "repo_url": "https://github.com/artreimus/notes-aws-machine-learning",
+          "stars": 23,
+          "description": "Exam notes for AWS Certified Machine Learning Engineer - Associate (MLA-C01).",
+          "why": "Actively maintained notes matching the current AWS ML cert.",
+          "stage": "cert_prep",
+          "cert_targets": [
+            "AWS MLA-C01"
+          ],
+          "labs": [
+            {
+              "name": "Exam notes by domain",
+              "path_or_url": "https://github.com/artreimus/notes-aws-machine-learning"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 6
+        },
+        {
+          "title": "GCP ML Certification Study Guide",
+          "repo_url": "https://github.com/zabir-nabil/gcp-ml-certification",
+          "stars": 35,
+          "description": "Study guide for the GCP Professional Machine Learning Certification.",
+          "why": "Domain coverage still structurally accurate despite being an older repo.",
+          "stage": "cert_prep",
+          "cert_targets": [
+            "Google Professional ML Engineer"
+          ],
+          "labs": [
+            {
+              "name": "One-week study guide by domain",
+              "path_or_url": "https://github.com/zabir-nabil/gcp-ml-certification"
+            }
+          ],
+          "video_local_path": null,
+          "video_source_url": null,
+          "phase": 6
+        }
+      ],
+      "stage_intro": {
+        "foundation": "Microsoft's lesson-and-quiz structure for breadth, paired with implementing the core algorithms from scratch in NumPy so the math isn't a black box.",
+        "intermediate": "The single most-cited hands-on ML text — Scikit-Learn through TensorFlow/Keras, landscape to production.",
+        "advanced": "PyTorch fundamentals, then Karpathy's from-scratch build-up of backprop through GPT for the theory the exams actually probe, then Transformers/NLP with the team that maintains the standard library for it.",
+        "cert_prep": "Exam-specific notes for each target credential — AWS MLA-C01 and Google Professional ML Engineer test different things."
+      }
+    }
+  ],
+  "phases": [
+    {
+      "number": 1,
+      "id": "phase-1",
+      "name": "Core Foundations",
+      "weeks": "Weeks 1-4",
+      "goal": "Get comfortable in a Linux shell, understand how networks actually move data, and start writing real Python.",
+      "tracks": [
+        {
+          "category_id": "linux",
+          "stages": [
+            "foundation"
+          ]
+        },
+        {
+          "category_id": "networking",
+          "stages": [
+            "foundation"
+          ]
+        },
+        {
+          "category_id": "python",
+          "stages": [
+            "foundation"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "id": "phase-2",
+      "name": "Programming Depth",
+      "weeks": "Weeks 5-7",
+      "goal": "Build real fluency in Python end-to-end, then get first contact with a systems language.",
+      "tracks": [
+        {
+          "category_id": "python",
+          "stages": [
+            "intermediate",
+            "advanced",
+            "cert_prep"
+          ]
+        },
+        {
+          "category_id": "rust",
+          "stages": [
+            "foundation",
+            "intermediate"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "id": "phase-3",
+      "name": "Full-Stack Build",
+      "weeks": "Weeks 8-11",
+      "goal": "Ship a real, deployed full-stack portfolio project.",
+      "tracks": [
+        {
+          "category_id": "fullstack",
+          "stages": [
+            "foundation",
+            "intermediate",
+            "advanced",
+            "cert_prep"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "id": "phase-4",
+      "name": "Infrastructure Mastery",
+      "weeks": "Weeks 12-15",
+      "goal": "Get RHCSA/RHCE and CCNA/CCNP-ready, and close out Rust with async work and a real CLI capstone.",
+      "tracks": [
+        {
+          "category_id": "linux",
+          "stages": [
+            "intermediate",
+            "advanced",
+            "cert_prep"
+          ]
+        },
+        {
+          "category_id": "networking",
+          "stages": [
+            "intermediate",
+            "advanced",
+            "cert_prep"
+          ]
+        },
+        {
+          "category_id": "rust",
+          "stages": [
+            "advanced",
+            "capstone"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "id": "phase-5",
+      "name": "Offensive Security",
+      "weeks": "Weeks 16-19",
+      "goal": "Get OSCP-ready — this phase leans directly on the Linux and networking depth from Phases 1 and 4.",
+      "tracks": [
+        {
+          "category_id": "cybersecurity",
+          "stages": [
+            "foundation",
+            "intermediate",
+            "advanced",
+            "cert_prep"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "id": "phase-6",
+      "name": "AI / Machine Learning",
+      "weeks": "Weeks 20-22",
+      "goal": "Build real ML engineering competence, cert-ready — this phase leans on the Python depth from Phase 2.",
+      "tracks": [
+        {
+          "category_id": "ai-ml",
+          "stages": [
+            "foundation",
+            "intermediate",
+            "advanced",
+            "cert_prep"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "id": "phase-7",
+      "name": "Capstone Integration",
+      "weeks": "Weeks 23+",
+      "goal": "Prove every track was actually learned, not just watched, by combining them into one real project.",
+      "tracks": [],
+      "capstone_brief": "Build and deploy a real full-stack application (Phase 3), on a Linux server you provision and harden yourself (Phase 4), behind a network topology you design and configure (Phase 4). Then, with explicit authorization on your own infrastructure, run your own penetration test against it using the OSCP-track tools and methodology from Phase 5, and write a real findings report. Optional: add one AI-powered feature to the app using what you built in Phase 6. This is the project that proves every track was actually learned, not just watched — it's also the single best portfolio piece from the whole program."
+    }
+  ]
+}
